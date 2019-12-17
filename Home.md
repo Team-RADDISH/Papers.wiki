@@ -2,4 +2,5 @@ Welcome to the Papers wiki!
 
 This is a place to record papers, notes, documentation, etc. that aren't transient in issues.
 
-* [[A recent review of all DA schemes and advances, Nice figures to get a sense of many techniques and issues!]]
+* [A recent review of all DA schemes and advances, Nice figures to get a sense of many techniques and issues!](https://onlinelibrary.wiley.com/doi/10.1002/wcc.535)
+* [A more advanced paper from Alex that is cited above, as an approach to deal with high dimensions.](https://www.cambridge.org/core/journals/advances-in-applied-probability/article/stable-particle-filter-for-a-class-of-highdimensional-statespace-models/904D64E95E2E5CCCB4AFE95E00EDD4FA)
