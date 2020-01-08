@@ -4,3 +4,5 @@ This is a place to record papers, notes, documentation, etc. that aren't transie
 
 * [A recent review of all DA schemes and advances, Nice figures to get a sense of many techniques and issues!](https://onlinelibrary.wiley.com/doi/10.1002/wcc.535)
 * [A more advanced paper from Alex that is cited above, as an approach to deal with high dimensions.](https://www.cambridge.org/core/journals/advances-in-applied-probability/article/stable-particle-filter-for-a-class-of-highdimensional-statespace-models/904D64E95E2E5CCCB4AFE95E00EDD4FA)
+* [Maeda/tdac: Successive estimation of a tsunami wavefield without earthquake source data: A data assimilation approach toward real‐time tsunami forecasting](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1002/2015GL065588)
+* [Maeda/tdac: Tsunami data assimilation of Cascadia seaﬂoor pressure gauge records from the 2012 Haida Gwaii earthquake](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1002/2016GL068368)
