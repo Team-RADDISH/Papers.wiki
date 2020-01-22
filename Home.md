@@ -12,5 +12,7 @@ This is a place to record papers, notes, documentation, etc. that aren't transie
 # Implementations
 
 * [GPU implementation of a particle filter, 2010, uses OpenGL](https://link.springer.com/article/10.1155/2010/181403)
-  * Main conclusion: Main bottlenecks are random number generation and cumulative sum of the CDF. These can be done by libraries modern GPUs. However, they don't say anything about data movement which is a bit shady (pun intended).
+  * Main conclusion: Main bottlenecks are random number generation and cumulative sum of the CDF. These can be done by libraries modern GPUs. 
+  * Possibly an allgather of particles is also required?
+  * They don't say anything about data movement which is a bit shady (pun intended).
 * [Fast, parallel implementation of particle filtering on the GPU architecture, 2013](https://asp-eurasipjournals.springeropen.com/track/pdf/10.1186/1687-6180-2013-148)
