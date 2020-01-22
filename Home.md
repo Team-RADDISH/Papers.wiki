@@ -8,4 +8,9 @@ This is a place to record papers, notes, documentation, etc. that aren't transie
 * [Maeda/tdac: Tsunami data assimilation of Cascadia seaﬂoor pressure gauge records from the 2012 Haida Gwaii earthquake](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1002/2016GL068368)
 * [Gordon 1993 First bootstrap filter paper](http://www.irisa.fr/aspi/legland/ref/gordon93a.pdf)
 * [Local Ensemble Transform Kalman Filter: An Efficient Scheme for Assimilating Atmospheric Data](https://www.atmos.umd.edu/~ekalnay/pubs/harlim_hunt05.pdf)
-* [GPU implementation of a particle filter, 10 years old but may be still useful.](https://link.springer.com/article/10.1155/2010/181403)
+
+# Implementations
+
+* [GPU implementation of a particle filter, 2010, uses OpenGL](https://link.springer.com/article/10.1155/2010/181403)
+  * Main conclusion: Main bottlenecks are random number generation and cumulative sum of the CDF. These can be done by libraries modern GPUs. However, they don't say anything about data movement which is a bit shady (pun intended).
+* [Fast, parallel implementation of particle filtering on the GPU architecture, 2013](https://asp-eurasipjournals.springeropen.com/track/pdf/10.1186/1687-6180-2013-148)
