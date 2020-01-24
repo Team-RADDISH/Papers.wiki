@@ -16,3 +16,4 @@ This is a place to record papers, notes, documentation, etc. that aren't transie
   * Possibly an allgather of particles is also required?
   * They don't say anything about data movement which is a bit shady (pun intended).
 * [Fast, parallel implementation of particle filtering on the GPU architecture, 2013](https://asp-eurasipjournals.springeropen.com/track/pdf/10.1186/1687-6180-2013-148)
+* [Cumulative sums in Cuda, Nvidia GPU Gems, Chapter 39](https://developer.nvidia.com/gpugems/gpugems3/part-vi-gpu-computing/chapter-39-parallel-prefix-sum-scan-cuda)
