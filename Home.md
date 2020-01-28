@@ -8,7 +8,8 @@ This is a place to record papers, notes, documentation, etc. that aren't transie
 * [Maeda/tdac: Tsunami data assimilation of Cascadia seaﬂoor pressure gauge records from the 2012 Haida Gwaii earthquake](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1002/2016GL068368)
 * [Gordon 1993 First bootstrap filter paper](http://www.irisa.fr/aspi/legland/ref/gordon93a.pdf)
 * [Local Ensemble Transform Kalman Filter: An Efficient Scheme for Assimilating Atmospheric Data](https://www.atmos.umd.edu/~ekalnay/pubs/harlim_hunt05.pdf)
-
+* [Fearnhead and Künsch, 2018. Particle Filters and Data Assimilation. Annual Review of Statistics and Its
+Application](https://www.annualreviews.org/doi/abs/10.1146/annurev-statistics-031017-100232)
 # Implementations
 
 * [GPU implementation of a particle filter, 2010, uses OpenGL](https://link.springer.com/article/10.1155/2010/181403)
