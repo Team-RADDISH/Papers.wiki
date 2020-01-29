@@ -11,6 +11,8 @@ This is a place to record papers, notes, documentation, etc. that aren't transie
 * [Fearnhead and Künsch, 2018. Particle Filters and Data Assimilation. Annual Review of Statistics and Its
 Application](https://www.annualreviews.org/doi/abs/10.1146/annurev-statistics-031017-100232)
 * [Malleson et al, 2019. Simulating crowds in real time with agent-based modelling and a particle filter](https://arxiv.org/abs/1909.09397)
+* [Dutykh et al, 2011, The VOLNA code for the numerical modelling of tsunami waves](https://www.sciencedirect.com/science/article/pii/S0997754611000574)
+
 # GPU Implementations
 
 * [GPU implementation of a particle filter, 2010, uses OpenGL](https://link.springer.com/article/10.1155/2010/181403)
