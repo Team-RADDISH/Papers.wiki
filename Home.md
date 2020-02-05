@@ -6,7 +6,7 @@ This is a place to record papers, notes, documentation, etc. that aren't transie
 
 * [A recent review of all DA schemes and advances, Nice figures to get a sense of many techniques and issues!](https://onlinelibrary.wiley.com/doi/10.1002/wcc.535)
 * [A more advanced paper from Alex that is cited above, as an approach to deal with high dimensions.](https://www.cambridge.org/core/journals/advances-in-applied-probability/article/stable-particle-filter-for-a-class-of-highdimensional-statespace-models/904D64E95E2E5CCCB4AFE95E00EDD4FA)
-* [Gordon 1993 First bootstrap filter paper](http://www.irisa.fr/aspi/legland/ref/gordon93a.pdf)
+* [Gordon, 1993, Novel approach to nonlinear/non-Gaussian Bayesian state estimation ](http://www.irisa.fr/aspi/legland/ref/gordon93a.pdf)
 * [Local Ensemble Transform Kalman Filter: An Efficient Scheme for Assimilating Atmospheric Data](https://www.atmos.umd.edu/~ekalnay/pubs/harlim_hunt05.pdf)
 * [Fearnhead and Künsch, 2018. Particle Filters and Data Assimilation. Annual Review of Statistics and Its
 Application](https://www.annualreviews.org/doi/abs/10.1146/annurev-statistics-031017-100232)
