@@ -2,10 +2,10 @@ Welcome to the Papers wiki!
 
 This is a place to record papers, notes, documentation, etc. that aren't transient in issues.
 
+# General DA papers
+
 * [A recent review of all DA schemes and advances, Nice figures to get a sense of many techniques and issues!](https://onlinelibrary.wiley.com/doi/10.1002/wcc.535)
 * [A more advanced paper from Alex that is cited above, as an approach to deal with high dimensions.](https://www.cambridge.org/core/journals/advances-in-applied-probability/article/stable-particle-filter-for-a-class-of-highdimensional-statespace-models/904D64E95E2E5CCCB4AFE95E00EDD4FA)
-* [Maeda/tdac: Successive estimation of a tsunami wavefield without earthquake source data: A data assimilation approach toward real‐time tsunami forecasting](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1002/2015GL065588)
-* [Maeda/tdac: Tsunami data assimilation of Cascadia seaﬂoor pressure gauge records from the 2012 Haida Gwaii earthquake](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1002/2016GL068368)
 * [Gordon 1993 First bootstrap filter paper](http://www.irisa.fr/aspi/legland/ref/gordon93a.pdf)
 * [Local Ensemble Transform Kalman Filter: An Efficient Scheme for Assimilating Atmospheric Data](https://www.atmos.umd.edu/~ekalnay/pubs/harlim_hunt05.pdf)
 * [Fearnhead and Künsch, 2018. Particle Filters and Data Assimilation. Annual Review of Statistics and Its
@@ -14,7 +14,17 @@ Application](https://www.annualreviews.org/doi/abs/10.1146/annurev-statistics-03
 * [Dutykh et al, 2011, The VOLNA code for the numerical modelling of tsunami waves](https://www.sciencedirect.com/science/article/pii/S0997754611000574)
 * [On parallel implementation of sequential Monte Carlo methods: the island particle model](https://link.springer.com/content/pdf/10.1007%2Fs11222-013-9429-x.pdf)
 
-# GPU Implementations
+# Volna-OP
+
+* [The VOLNA-OP2 tsunami code (version 1.5)](https://www.geosci-model-dev.net/11/4621/2018/)
+
+
+# Maeda Code
+
+* [Successive estimation of a tsunami wavefield without earthquake source data: A data assimilation approach toward real‐time tsunami forecasting](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1002/2015GL065588)
+* [Tsunami data assimilation of Cascadia seaﬂoor pressure gauge records from the 2012 Haida Gwaii earthquake](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1002/2016GL068368)
+
+# GPU Implementations of Particle Filter
 
 * [GPU implementation of a particle filter, 2010, uses OpenGL](https://link.springer.com/article/10.1155/2010/181403)
   * Main conclusion: Main bottlenecks are random number generation and cumulative sum of the CDF. These can be done by libraries modern GPUs. 
