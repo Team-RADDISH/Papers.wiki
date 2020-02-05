@@ -11,13 +11,12 @@ This is a place to record papers, notes, documentation, etc. that aren't transie
 * [Fearnhead and Künsch, 2018. Particle Filters and Data Assimilation. Annual Review of Statistics and Its
 Application](https://www.annualreviews.org/doi/abs/10.1146/annurev-statistics-031017-100232)
 * [Malleson et al, 2019. Simulating crowds in real time with agent-based modelling and a particle filter](https://arxiv.org/abs/1909.09397)
-* [Dutykh et al, 2011, The VOLNA code for the numerical modelling of tsunami waves](https://www.sciencedirect.com/science/article/pii/S0997754611000574)
-* [On parallel implementation of sequential Monte Carlo methods: the island particle model](https://link.springer.com/content/pdf/10.1007%2Fs11222-013-9429-x.pdf)
+* [Verge et al, 2015, On parallel implementation of sequential Monte Carlo methods: the island particle model](https://link.springer.com/content/pdf/10.1007%2Fs11222-013-9429-x.pdf)
 
 # Volna-OP
 
-* [The VOLNA-OP2 tsunami code (version 1.5)](https://www.geosci-model-dev.net/11/4621/2018/)
-
+* [Reguly et al, 2018, The VOLNA-OP2 tsunami code (version 1.5)](https://www.geosci-model-dev.net/11/4621/2018/)
+* [Dutykh et al, 2011, The VOLNA code for the numerical modelling of tsunami waves](https://www.sciencedirect.com/science/article/pii/S0997754611000574)
 
 # Maeda Code
 
