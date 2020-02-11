@@ -28,6 +28,6 @@ Application](https://www.annualreviews.org/doi/abs/10.1146/annurev-statistics-03
 * [Hendeby et al, 2010, GPU implementation of a particle filter (with OpenGL)](https://link.springer.com/article/10.1155/2010/181403)
   * Main conclusion: Main bottlenecks are random number generation and cumulative sum of the CDF. These can be done by libraries modern GPUs. 
   * Possibly an allgather of particles is also required?
-  * They don't say anything about data movement which is a bit shady (pun intended).
+  * Time attributed to generation of random numbers is in fact time spent doing data copy because random numbers are generated on CPU.
 * [Gelencsér-Horváth et al, 2013, Fast, parallel implementation of particle filtering on the GPU architecture (with CUDA)](https://asp-eurasipjournals.springeropen.com/track/pdf/10.1186/1687-6180-2013-148)
 * [Cumulative sums in Cuda, Nvidia GPU Gems, Chapter 39](https://developer.nvidia.com/gpugems/gpugems3/part-vi-gpu-computing/chapter-39-parallel-prefix-sum-scan-cuda)
