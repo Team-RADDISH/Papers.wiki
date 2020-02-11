@@ -20,8 +20,8 @@ Application](https://www.annualreviews.org/doi/abs/10.1146/annurev-statistics-03
 
 # Maeda Code
 
-* [Successive estimation of a tsunami wavefield without earthquake source data: A data assimilation approach toward real‐time tsunami forecasting](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1002/2015GL065588)
-* [Tsunami data assimilation of Cascadia seaﬂoor pressure gauge records from the 2012 Haida Gwaii earthquake](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1002/2016GL068368)
+* [Maeda et al, 2015, Successive estimation of a tsunami wavefield without earthquake source data: A data assimilation approach toward real‐time tsunami forecasting](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1002/2015GL065588)
+* [Gusman et al, 2016, Tsunami data assimilation of Cascadia seaﬂoor pressure gauge records from the 2012 Haida Gwaii earthquake](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1002/2016GL068368)
 
 # GPU Implementations of Particle Filter
 
