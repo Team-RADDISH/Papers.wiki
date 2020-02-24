@@ -13,6 +13,7 @@ Application](https://www.annualreviews.org/doi/abs/10.1146/annurev-statistics-03
 * [Malleson et al, 2019. Simulating crowds in real time with agent-based modelling and a particle filter](https://arxiv.org/abs/1909.09397)
 * [Verge et al, 2015, On parallel implementation of sequential Monte Carlo methods: the island particle model](https://link.springer.com/content/pdf/10.1007%2Fs11222-013-9429-x.pdf)
 * [Van Leeuwen, 2009, Particle Filtering in Geophysical Systems](https://journals.ametsoc.org/doi/pdf/10.1175/2009MWR2835.1)
+* [Van Leeuwen, 2019, Particle filters for high-dimensional geoscience applications: A review](https://doi.org/10.1002/qj.3551)
 
 # Volna-OP
 
