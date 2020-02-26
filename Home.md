@@ -14,6 +14,8 @@ Application](https://www.annualreviews.org/doi/abs/10.1146/annurev-statistics-03
 * [Verge et al, 2015, On parallel implementation of sequential Monte Carlo methods: the island particle model](https://link.springer.com/content/pdf/10.1007%2Fs11222-013-9429-x.pdf)
 * [Van Leeuwen, 2009, Particle Filtering in Geophysical Systems](https://journals.ametsoc.org/doi/pdf/10.1175/2009MWR2835.1)
 * [Van Leeuwen, 2019, Particle filters for high-dimensional geoscience applications: A review](https://doi.org/10.1002/qj.3551)
+* [Jain et al, 2018, Dynamically adaptive data-driven simulation of extreme hydrological flows](https://www.sciencedirect.com/science/article/abs/pii/S1463500317302019)
+  * Paper on tsunami simulation with PDAF
 
 # Volna-OP
 
