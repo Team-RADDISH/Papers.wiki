@@ -16,6 +16,7 @@ Application](https://www.annualreviews.org/doi/abs/10.1146/annurev-statistics-03
 * [Van Leeuwen, 2019, Particle filters for high-dimensional geoscience applications: A review](https://doi.org/10.1002/qj.3551)
 * [Jain et al, 2018, Dynamically adaptive data-driven simulation of extreme hydrological flows](https://www.sciencedirect.com/science/article/abs/pii/S1463500317302019)
   * Paper on tsunami simulation with PDAF
+* [Yang et all, 2019, Tsunami Wavefield Reconstruction and ForecastingUsing the Ensemble Kalman Filter](https://agupubs.onlinelibrary.wiley.com/doi/epdf/10.1029/2018GL080644)
 
 # Volna-OP
 
